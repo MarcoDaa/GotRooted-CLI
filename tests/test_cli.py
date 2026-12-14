@@ -11,7 +11,7 @@ from urllib.parse import parse_qs, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from unittest.mock import patch
 
-from gotrooted_cli.cli import LOGO, LOGO_WORD, main
+from gotrooted_cli.cli import LOGO, main
 from gotrooted_cli.client import APIError, GotRootedClient, GotRootedError, ip_lookup
 
 
@@ -115,9 +115,9 @@ class MockServerMixin:
 class CLITests(MockServerMixin, unittest.TestCase):
     def test_help_banner_is_the_gotrooted_wordmark(self):
         lines = LOGO.splitlines()
-        self.assertEqual(LOGO_WORD, "GOTROOTED")
         self.assertEqual(len(lines), 5)
-        self.assertEqual(len({len(line) for line in lines}), 1)
+        self.assertEqual(lines[0], "   __________  __________  ____  ____  ________________")
+        self.assertEqual(lines[-1], r"\____/\____/ /_/ /_/ |_|\____/\____/ /_/ /_____/_____/")
 
     def test_search_json_output_and_empty_result_exit_zero(self):
         stdout = io.StringIO()
