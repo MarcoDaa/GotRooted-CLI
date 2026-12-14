@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/gotrooted-logo.webp" alt="GotRooted logo" width="280" height="280">
+  <img src="docs/assets/gotrooted-logo.webp" alt="GotRooted logo" width="220" height="220">
   <h1>GotRooted CLI</h1>
   <p><strong>Security intelligence from your terminal</strong></p>
   <p>Python CLI · CVE · EPSS · CISA KEV · Exploits · IP / ASN</p>
