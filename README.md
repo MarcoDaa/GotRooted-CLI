@@ -6,7 +6,7 @@
   <p>Search CVEs, inspect CVSS and EPSS, review public exploit references, browse CISA KEV, and look up IP/ASN data.</p>
   <p>
     <a href="https://gotrooted.org/">Website</a> ·
-    <a href="https://gotrooted.org/developers">API documentation</a> ·
+    <a href="https://gotrooted.org/api">API documentation</a> ·
     <a href="https://github.com/MarcoDaa/GotRooted-CLI/issues">Report an issue</a>
   </p>
 </div>
@@ -15,7 +15,7 @@
   <img src="docs/assets/cli-demo.svg" alt="GotRooted CLI showing CVE-2024-3094 risk data in a colored terminal" width="900">
 </p>
 
-GotRooted CLI is a lightweight Python client for the public [GotRooted security intelligence API](https://gotrooted.org/developers). It is designed for analysts, pentesters, blue teams, incident responders, and automation workflows that need readable terminal output or structured JSON.
+GotRooted CLI is a lightweight Python client for the public [GotRooted security intelligence API](https://gotrooted.org/api). It is designed for analysts, pentesters, blue teams, incident responders, and automation workflows that need readable terminal output or structured JSON.
 
 > **Use responsibly:** The CLI queries public APIs and follows their published behavior. It does not scrape pages, bypass rate limits, download exploit code, or execute payloads. `ip lookup` is an optional external lookup and sends the IP address you enter to IPWHOIS.
 
@@ -192,10 +192,10 @@ GotRooted CLI uses the documented public endpoints on [gotrooted.org](https://go
 - `GET /api/kev` — CISA KEV records
 - `GET /api/trending.json` — current trend signals
 
-Read the current API reference, response examples, and use policy at **[GotRooted API documentation and use policy](https://gotrooted.org/developers)**. The site and API are independent from the optional IPWHOIS lookup.
+Read the current API reference, response examples, and use policy at **[GotRooted API documentation and use policy](https://gotrooted.org/api)**. The site and API are independent from the optional IPWHOIS lookup.
 
 - No account, API key, or authentication token is required.
-- The public API may throttle automated CVE/exploit detail requests after **30 requests per minute per IP and Worker instance**. The API returns `429` and may include `Retry-After`; this is an abuse safeguard, not a global quota or SLA. See the [official policy](https://gotrooted.org/developers#api-policy-title) for the current wording.
+- The public API may throttle automated CVE/exploit detail requests after **30 requests per minute per IP and Worker instance**. The API returns `429` and may include `Retry-After`; this is an abuse safeguard, not a global quota or SLA. See the [official policy](https://gotrooted.org/api#api-policy-title) for the current wording.
 - The CLI does not automatically retry `429` responses and does not automatically paginate or fan out requests. A combined CVE + exploit search makes exactly two sequential requests.
 - Prefer cached collection/search endpoints for recurring work. Avoid tight loops, repeated full-feed downloads, or high-frequency polling. Respect `Retry-After` when supplied.
 - API data aggregates third-party sources and can be delayed, incomplete, or corrected upstream. Verify critical findings against linked primary advisories and vendor guidance.

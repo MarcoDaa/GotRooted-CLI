@@ -13,7 +13,7 @@ from typing import Any, Mapping
 from . import __version__
 
 DEFAULT_BASE_URL = "https://gotrooted.org"
-USER_AGENT = f"GotRootedCLI/{__version__} (+https://gotrooted.org/developers)"
+USER_AGENT = f"GotRootedCLI/{__version__} (+https://gotrooted.org/api)"
 
 
 class GotRootedError(Exception):

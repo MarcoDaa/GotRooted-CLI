@@ -29,7 +29,7 @@ gotrooted = "gotrooted_cli.cli:main"
 
 [project.urls]
 Homepage = "https://gotrooted.org/"
-Documentation = "https://gotrooted.org/developers"
+Documentation = "https://gotrooted.org/api"
 Repository = "https://github.com/MarcoDaa/GotRooted-CLI"
 Issues = "https://github.com/MarcoDaa/GotRooted-CLI/issues"
 
