@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="570" viewBox="0 0 1160 570" role="img" aria-labelledby="title desc">
+  <title id="title">GotRooted CLI CVE lookup</title>
+  <desc id="desc">Terminal output for a GotRooted CVE lookup, showing CVSS 10, critical severity, EPSS 86.46 percent, description and references.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07120d"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".38"/></filter>
+  </defs>
+  <rect width="1160" height="570" rx="28" fill="#07100d"/>
+  <rect x="22" y="22" width="1116" height="526" rx="18" fill="url(#bg)" stroke="#264b36" filter="url(#shadow)"/>
+  <path d="M40 22h1080a18 18 0 0 1 18 18v38H22V40a18 18 0 0 1 18-18Z" fill="#101b17"/>
+  <circle cx="52" cy="52" r="7" fill="#fb7185"/><circle cx="76" cy="52" r="7" fill="#fbbf24"/><circle cx="100" cy="52" r="7" fill="#4ade80"/>
+  <text x="580" y="58" text-anchor="middle" fill="#8ca295" font-family="ui-monospace,monospace" font-size="15">gotrooted — security intelligence</text>
+  <text x="58" y="119" fill="#4ade80" font-family="ui-monospace,monospace" font-size="18" font-weight="700">$</text>
+  <text x="82" y="119" fill="#e5f5eb" font-family="ui-monospace,monospace" font-size="18">gotrooted cve CVE-2024-3094</text>
+  <text x="58" y="170" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="22" font-weight="800">CVE-2024-3094</text>
+  <text x="58" y="207" fill="#aab8b0" font-family="ui-monospace,monospace" font-size="16">Severity</text>
+  <text x="150" y="207" fill="#fb7185" font-family="ui-monospace,monospace" font-size="16" font-weight="800">CRITICAL</text>
+  <text x="280" y="207" fill="#aab8b0" font-family="ui-monospace,monospace" font-size="16">| CVSS 10.0 | EPSS 86.46% | CISA KEV no</text>
+  <text x="58" y="243" fill="#b8c4bd" font-family="ui-monospace,monospace" font-size="15">Published 2024-03-29T17:15:21.150000Z</text>
+  <text x="58" y="272" fill="#b8c4bd" font-family="ui-monospace,monospace" font-size="15">Product   xz</text>
+  <text x="58" y="322" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="16" font-weight="700">Description</text>
+  <text x="58" y="352" fill="#aab8b0" font-family="ui-monospace,monospace" font-size="14">Malicious code was discovered in the upstream tarballs of xz, starting with</text>
+  <text x="58" y="376" fill="#aab8b0" font-family="ui-monospace,monospace" font-size="14">version 5.6.0. Through a series of complex obfuscations, the liblzma build</text>
+  <text x="58" y="400" fill="#aab8b0" font-family="ui-monospace,monospace" font-size="14">process extracts a prebuilt object file from a disguised test file …</text>
+  <text x="58" y="448" fill="#67e8f9" font-family="ui-monospace,monospace" font-size="16" font-weight="700">References</text>
+  <text x="58" y="476" fill="#86efac" font-family="ui-monospace,monospace" font-size="13">• https://www.openwall.com/lists/oss-security/2024/03/29/4</text>
+  <text x="58" y="509" fill="#586b60" font-family="ui-monospace,monospace" font-size="13">Live GotRooted API data · values may change as upstream sources update</text>
+  <rect x="938" y="478" width="160" height="42" rx="10" fill="#0c2517" stroke="#236b3c"/>
+  <text x="1018" y="504" text-anchor="middle" fill="#86efac" font-family="ui-monospace,monospace" font-size="12" font-weight="700">NO API KEY</text>
+</svg>
